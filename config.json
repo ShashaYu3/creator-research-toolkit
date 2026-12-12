@@ -1,0 +1,10 @@
+{
+  "keywords": [],
+  "categories": ["27", "28"],
+  "region_code": "US",
+  "relevance_language": "",
+  "days_back": 30,
+  "max_results_per_source": 25,
+  "max_search_requests_per_run": 4,
+  "refresh_existing_limit": 500
+}

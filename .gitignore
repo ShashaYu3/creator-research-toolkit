@@ -1,0 +1,8 @@
+api_key.txt
+privacy-accepted.txt
+research.db*
+*.log
+report.csv
+video_history.csv
+channel_history.csv
+__pycache__/
